@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Athletics Carnival Sign Up</title>
+</head>
+<body>
+    <h1>Athletics Carnival Registration</h1>
+    <p>Fields marked * are required</p>
+
+    <form action="">
+        <fieldset>
+        <legend>Student Details</legend>
+        <label>First Name *</label> <br>
+        <input type="text"  placeholder="Jordan" required> <br> <br>
+        <label>Student email *</label> <br>
+        <input type="email" placeholder="name@school.edu.au" required> <br> <br>
+        <label>Age</label> <br>
+        <input type="number" min="15" max="19"> <br> <br>
+        <label>Date of Birth</label> <br>
+        <input type="date" min="2007-01-01" max="2011-01-01"> 
+        </fieldset>
+
+        <fieldset>
+            <legend>Events</legend>
+            <br>
+            <label>House *</label><br><br>
+            <input type="radio" name="sport" id="red"><label for="red">Red</label>
+            <input type="radio" name="sport" id="blue"><label for="blue">Blue</label>
+            <input type="radio" name="sport" id="green"><label for="green">Green</label>
+            <input type="radio" name="sport" id="yellow"><label for="yellow">Yellow</label> <br><br>
+
+            <label>Events Entered (choose any)</label> <br><br>
+            <input type="checkbox" name="Events" id="100"> <label for="100">100m</label> <br>
+            <input type="checkbox" name="Events" id="400"> <label for="400">400m</label> <br>
+            <input type="checkbox" name="Events" id="long"> <label for="long">Long jump</label> <br>
+            <input type="checkbox" name="Events" id="shot"> <label for="shot">Shot put</label> <br> <br>
+
+            <label>T-shirt size</label> <br>
+            <select>
+                <option>Small</option>
+                <option>Medium</option>
+                <option>Large</option>
+                <option>Extra Large</option>
+            </select> <br> <br>
+            
+            <label>Medical Notes</label> <br>
+            <textarea name="" id="" placeholder="Allergies, injuries, etc."></textarea>
+        </fieldset> <br>
+        <button type="submit">Register</button>
+        <button type="reset">Clear Form</button>
+    </form>
+</body>
+</html>
