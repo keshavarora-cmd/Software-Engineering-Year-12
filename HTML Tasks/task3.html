@@ -1,0 +1,97 @@
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Reviews</title>
+
+    <style>
+        .header {
+            text-align: center;
+            background-color: rgb(2,56,83);
+            top: 0;
+            padding: 10px;
+            color: white;
+            font-size: large;
+        }
+        body {
+            margin: auto;
+        }
+        .cards {
+            
+            width: 80%;
+            margin: 10px;
+            border-radius: 15px;
+            padding: 15px 20px;
+            border: 2px solid black;
+            
+        }
+
+        .cards span {
+            color: white;
+            background-color: rgb(2,56,83);
+            padding: 5px;
+            border-radius: 10px;
+        }
+
+        .cards h2 {
+            margin: 0px;
+        }
+
+        .author {
+            color: grey;
+        }
+
+        .active {
+            border: 5px solid goldenrod;
+            background-color: rgb(242, 223, 176);
+        }
+        .main {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .stars {
+            color: goldenrod;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="header">
+        <h1>Year 12 Book Club</h1>
+        <p><i>Reviews by students, for students</i></p>
+    </div>
+    <div class="main">
+    <div class="cards active">
+        <p><span>BOOK OF THE MONTH</span></p>
+        <h2>The Midnight Library</h2>
+        <p class="author">by Matt Haig</p>
+        <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <p>A thoughtful story about the choices we make. 
+            Easy to read and hard to put down.</p>
+    </div>
+
+    <div class="cards">
+        <h2>Holes</h2>
+        <p class="author">by Louis Sachar</p>
+        <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9734</p>
+        <p>Three timelines that click 
+            together perfectly by the final chapter.</p>
+    </div>
+
+    <div class="cards">
+        <h2>Tomorrow, When the War Began</h2>
+        <p class="author">by John Marsden</p>
+        <p class="stars"> &#9733;&#9733;&#9733;&#9734;&#9734;</p>
+        <p>A tense Australian classic. The middle drags
+            a little but the ending is worth it.
+        </p>
+    </div>
+    </div>
+</body>
+</html>
